@@ -9,7 +9,6 @@ export class Loginpage {
 
     constructor(page: Page) {
         this.page = page;
-
         this.usernameInput = page.locator('input[name="username"]');
         this.passwordInput = page.locator('input[name="password"]');
         this.loginButton = page.getByRole('button', { name: 'Log In' });
